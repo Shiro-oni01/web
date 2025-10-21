@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    height: 780px;
+}
+
+/* ===== LEFT DIV ===== */
+.div_left{
+    width: 50%;
+    height: 780px;
+    background-color: #4A00FF;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+#title{
+    width: 433px;
+    font-size: 40px;
+    margin-top: 250px;
+    margin-left: 100px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#comment{
+    width: 450px;
+    font-size: 17px;
+    margin-top: 30px;
+    margin-left: 100px;
+    line-height: 23px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.div_left button{
+    width: 150px;
+    height: 35px;
+    border-radius: 30px;
+    margin-left: 100px;
+    margin-top: 30px;
+    color: white;
+    background-color: black;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.div_left button:hover{
+    background-color: #333;
+}
+
+/* ===== RIGHT DIV ===== */
+.div_right{
+    width: 50%;
+    height: 780px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.div_right h1{
+    font-size: 130px;
+    font-weight: 400;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* O‘rta ekran: 851px–895px */
+@media (max-width: 895px) and (min-width: 851px){
+    #title{
+        font-size: 36px;
+        margin-top: 150px;
+        margin-left: 50px;
+    }
+
+    .div_right h1{
+        font-size: 70px;
+        margin-top: 200px;
+    }
+}
+
+/* Planshet: ≤850px */
+@media (max-width: 850px){
+    .container{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .div_left, .div_right{
+        width: 100%;
+        height: auto;
+        text-align: center;
+    }
+
+    #title{
+        width: 90%;
+        margin: 50px auto 0 auto;
+        font-size: 32px;
+    }
+
+    #comment{
+        width: 90%;
+        margin: 20px auto 0 auto;
+        font-size: 16px;
+        line-height: 22px;
+    }
+
+    .div_left button{
+        margin: 20px auto 40px auto;
+    }
+
+    .div_right h1{
+        font-size: 90px;
+        margin: 40px 0;
+    }
+}
+
+/* Telefon: ≤480px */
+@media (max-width: 480px){
+    #title{
+        font-size: 24px;
+        margin-top: 30px;
+    }
+
+    #comment{
+        font-size: 14px;
+        line-height: 20px;
+        margin-top: 15px;
+    }
+
+    .div_left button{
+        width: 120px;
+        height: 35px;
+        font-size: 14px;
+        margin-top: 15px;
+    }
+
+    .div_right h1{
+        font-size: 60px;
+        margin: 20px 0;
+    }
+}

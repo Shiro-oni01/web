@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 24px;
+    color: #111;
+    background: #fff;
+}
+
+/* Jadvalni scroll qilish uchun wrapper */
+.wrap {
+    max-width: 100%;
+    overflow-x: auto;
+    margin: 0;
+}
+
+/* Sarlavha */
+.page_title {
+    margin: 0 0 16px 0;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: left;
+    text-transform: uppercase;
+    color: #111;
+}
+
+/* Jadval asosiy uslubi */
+.simple_table {
+    width: 100%;
+    border-collapse: collapse;
+    text-transform: uppercase;
+    min-width: 600px; /* Desktopda yaxshi ko‘rinish uchun */
+}
+
+.simple_table td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #d0d0d0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* 1-bolim: chap, 2-bolim: markaz, 3-bolim: o‘ng */
+.simple_table td:first-child {
+    text-align: left;
+    padding-left: 6px;
+}
+
+.simple_table td:nth-child(2) {
+    text-align: center;
+}
+
+.simple_table td:nth-child(3) {
+    text-align: right;
+    padding-right: 6px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Tabletlar: 521px–899px */
+@media (max-width: 899px) and (min-width: 521px){
+    .page_title {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .simple_table td {
+        padding: 10px 8px;
+        font-size: 16px;
+    }
+}
+
+/* Telefonlar: ≤520px */
+@media (max-width: 520px){
+    .page_title {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .simple_table {
+        min-width: 400px; /* Jadval scrollable bo‘lsin */
+    }
+
+    .simple_table td {
+        font-size: 14px;
+        padding: 8px 6px;
+    }
+}
